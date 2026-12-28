@@ -1,296 +1,316 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MY-profile</title>
-    <link rel="stylesheet" href="index.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Raafat Mohamed — IT Support Specialist</title>
+<meta name="description" content="Ahmed Raafat Mohamed — IT Support Specialist working across software, hardware and databases. Two years of enterprise support in a group with more than 20 branches, a call center and a factory.">
+<meta name="author" content="Ahmed Raafat Mohamed">
+<meta property="og:title" content="Ahmed Raafat Mohamed — IT Support Specialist">
+<meta property="og:description" content="IT support across software, hardware and databases: Windows, POS and cashier systems, receipt printers, networks, SQL Server.">
+<meta property="og:type" content="profile">
+<meta property="og:image" content="ahmed-profile.jpg">
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --ink:#15181d; --muted:#5a616c;
+  --line:#e3e6ec; --accent:#0e6b61; --accent-soft:#e7f2f0;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#101217; --card:#191c23; --ink:#eef1f5; --muted:#a2aab7;
+         --line:#2a2f39; --accent:#5fcbba; --accent-soft:#16302c; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Kufi Arabic","Noto Naskh Arabic",Tahoma,sans-serif;
+  font-size:16px}
+[hidden]{display:none !important}
+.wrap{max-width:820px;margin:0 auto;padding:20px 16px 56px}
+.topbar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:12px}
+.lang{border:1px solid var(--line);background:var(--card);color:var(--muted);padding:6px 14px;
+  border-radius:999px;font:inherit;font-size:14px;line-height:1.2;cursor:pointer}
+.lang:hover{border-color:var(--accent)}
+.lang[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.hero{display:flex;align-items:center;gap:18px}
+.photo{width:104px;height:104px;border-radius:14px;object-fit:cover;flex:0 0 auto;background:var(--line)}
+h1{margin:0;font-size:26px;line-height:1.2;letter-spacing:.3px}
+.name-ar{margin:4px 0 0;font-size:19px;color:var(--muted);line-height:1.4}
+#page-en .name-ar{direction:rtl;text-align:left}
+#page-ar .name-ar{direction:ltr;text-align:right}
+.ltr{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.role{margin:8px 0 0;font-size:16px;font-weight:600;color:var(--accent)}
+.loc{margin:2px 0 0;font-size:14px;color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.links a{display:inline-block;text-decoration:none;font-size:14px;padding:7px 12px;border-radius:999px;
+  border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.links a:hover{border-color:var(--accent);color:var(--accent)}
+section{margin-top:16px}
+h2{margin:0 0 12px;font-size:13px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);font-weight:700}
+p{margin:0 0 10px}
+p:last-child{margin-bottom:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.skill{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--bg)}
+.skill h3{margin:0 0 4px;font-size:14px;font-weight:700;color:var(--accent)}
+.skill p{margin:0;font-size:14px;color:var(--muted)}
+.entry{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
+.entry h3{margin:0;font-size:17px}
+.dates{font-size:14px;color:var(--muted);white-space:nowrap}
+.sub{margin:2px 0 10px;font-size:14px;color:var(--muted)}
+ul{margin:0;padding-inline-start:20px}
+li{margin:4px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px;padding:0;list-style:none}
+.tags li{margin:0;font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:600}
+.edu{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
+footer{margin-top:24px;font-size:13px;color:var(--muted);text-align:center}
+@media (max-width:520px){
+  .wrap{padding:14px 12px 44px}
+  .hero{gap:14px;padding:16px}
+  .photo{width:76px;height:76px;border-radius:12px}
+  h1{font-size:20px}
+  .name-ar{font-size:16px}
+  .role{font-size:14px}
+  .card{padding:16px}
+}
+@media print{
+  body{background:#fff;color:#000}
+  .topbar{display:none}
+  .card{border:0;padding:0}
+  .hero{padding:0}
+  section{margin-top:14px}
+}
+</style>
 </head>
 <body>
-    <header>
-        <a href="#" class="logo">ahmed</a>  
-            
-        
-        <nav class="continer-1">            
-            <a href="#services">services</a></div>
-            <a href="#projects">projects </a></div>
-            <a href="#contact">contact</a></div>
-        </nav>
+<div class="wrap">
 
+  <div class="topbar">
+    <button class="lang" id="btn-en" type="button" aria-pressed="true">English</button>
+    <button class="lang" id="btn-ar" type="button" aria-pressed="false">العربية</button>
+  </div>
+
+  <div id="page-en" lang="en" dir="ltr">
+
+    <header class="card hero">
+      <img class="photo" src="ahmed-profile.jpg" width="104" height="104" alt="Ahmed Raafat Mohamed">
+      <div>
+        <h1>AHMED RAAFAT MOHAMED</h1>
+        <p class="name-ar" lang="ar" dir="rtl">أحمد رأفت محمد</p>
+        <p class="role">IT Support Specialist — Software, Hardware and Databases</p>
+        <p class="loc">Cairo, Helwan, Egypt</p>
+      </div>
     </header>
-    <section class="main">
-        <div>
-            <h2>hello i.am ahmed <br><span>
-                web creator
-            </span></h2>
-            <h3>i build web sit</h3>
-            <a href="#projects"class="maine-btn">view my works</a>
-            <div class="social-icons">
-                <a href="#"><i class="fab fa-linkedin"></i></a>
-                <a href="#"><i class="fab fa-linkedin"></i></a>
-                <a href="#"><i class="fab fa-linkedin"></i></a>
-                <a href="#"><i class="fab fa-linkedin"></i></a>
-            </div>
-        </div>
+
+    <div class="links">
+      <a href="tel:+201099050462">01099050462</a>
+      <a href="mailto:ahmedrafeet93@gmail.com">ahmedrafeet93@gmail.com</a>
+      <a href="https://www.linkedin.com/in/ahmed-rafeet-1301821b9/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Andahmed" target="_blank" rel="noopener">GitHub</a>
+    </div>
+
+    <section class="card">
+      <h2>About</h2>
+      <p>IT support specialist with more than two years of hands-on experience across software, hardware and databases, supporting a group of more than 20 branches, a call center and a factory.</p>
+      <p>Work covers Windows desktops, POS and cashier systems, receipt printers, network connectivity and SQL Server databases. I also build the tools when the business needs one.</p>
     </section>
-    <section class="cards" id="services">
-        <h2 class="title">services</h2>
-        <Div class="content">
-        <Div class="card">
-            <div class="icon">
-                <i class="fab fa-linkedin"></i>
-            </div>
-            <div class="info">
-                <h3>script ss</h3>
-                <p>i can help youana ahmed <br> i can help youan help you i can help youana ahmed <br> i can help youan help you</p>
-            </div>
-            </Div>
-            <Div class="card">
-                <div class="icon">
-                    <i class="fab fa-linkedin"></i>
-                </div>
-                <div class="info">
-                    <h3>script ss</h3>
-                    <p> can help youana <br> ahmed i can help youana ahmed i can help you</p>
-                </div>
-                </Div>
-                <Div class="card">
-                    <div class="icon">
-                        <i class="fab fa-linkedin"></i>
-                    </div>
-                    <div class="info">
-                        <h3>script ss</h3>
-                        <p> can help youana
-                        <br> ahmed i can help youana ahmed i can help you</p>
-                    </div>
-                    </Div>
-                    <Div class="card">
-                        <div class="icon">
-                            <i class="fab fa-linkedin"></i>
-                        </div>
-                        <div class="info">
-                            <h3>script ss</h3>
-                            <p> can help youana <br> ahmed i can help youana ahmed i can help you</p>
-                        </div>
-                        </Div>
-                        <Div class="card">
-                            <div class="icon">
-                                <i class="fab fa-linkedin"></i>
-                            </div>
-                            <div class="info">
-                                <h3>script ss</h3>
-                                <p> can help youana <br> ahmed i can help youana ahmed i can help you</p>
-                            </div>
-                            </Div>        
-        </Div>
-    </section> 
-    <section class="projects" id="projects">
-        <h2 class="title">projects</h2>
-        <div class="content">
-            <div class="projects-card">
-                <div class="projects-image">
-                    <img src="p-1.bmp"/>
-                </div>
-                <div class="projects-info">
-                    <p class="projects-gATEGory">work my free work</p>
-                    <strong class="projects-title">
-                        <Span>devbooks</Span>
-                        <a href="#" class="more-details">moredetails</a>
 
-                    </strong>
-                </div>
-            </div>
-
-
-            <div class="projects-card">
-                <div class="projects-image">
-                    <img src="p-2.bmp"/>
-                </div>
-                <div class="projects-info">
-                    <p class="projects-gATEGory"> my work login PAGE</p>
-                    <strong class="projects-title">
-                        <Span>devbooks</Span>
-                        <a href="https://andahmed.github.io/login/" class="more-details">moredetails</a>
-                    </strong>
-                </div>
-            </div>
-
-
-
-
-
-
-            <div class="projects-card">
-              <div class="projects-image">
-                  <img src="p-3.jpg"/>
-              </div>
-              <div class="projects-info">
-                  <p class="projects-gATEGory"> my work CRUDS
-                  </p>
-                  <strong class="projects-title">
-                      <Span>devbooks</Span>
-                      <a href="https://andahmed.github.io/CRUDS/" class="more-details">moredetails</a>
-                  </strong>
-              </div>
-          </div>
-
-
-
-
-
-
-          <div class="projects-card">
-            <div class="projects-image">
-                <img src="p-10.jpg"/>
-            </div>
-            <div class="projects-info">
-                <p class="projects-gATEGory"> my work Free work </p>
-                <strong class="projects-title">
-                    <Span>devbooks</Span>
-                    <a href="https://andahmed.github.io/work/work.html" class="more-details">moredetails</a>
-                </strong>
-            </div>
+    <section class="card">
+      <h2>Skills</h2>
+      <div class="grid">
+        <div class="skill">
+          <h3>IT support</h3>
+          <p>Windows desktops, hardware troubleshooting and repair, software installation and updates, user support, ticketing and documentation</p>
         </div>
-
-            <div class="projects-card">
-                <div class="projects-image">
-                    <img src="p-4.jpg"/>
-                </div>
-                <div class="projects-info">
-                    <p class="projects-gATEGory">my work List free work</p>
-                    <strong class="projects-title">
-                        <Span>devbooks</Span>
-                        <a href="https://andahmed.github.io/new.list/" class="more-details">moredetails</a>
-
-                    </strong>
-
-
-
-                </div>
-            </div>
-            <div class="projects-card">
-                <div class="projects-image">
-                    <img src="p-5.jpg"/>
-                </div>
-                <div class="projects-info">
-                    <p class="projects-gATEGory">work my work work too</p>
-                    <strong class="projects-title">
-                        <Span>devbooks</Span>
-                        <a href="https://andahmed.github.io/moon/moon.html" class="more-details">more details</a>
-
-                    </strong>
-
-
-
-                </div>
-            </div>
-            <div class="projects-card">
-                <div class="projects-image">
-                    <img src="p-6.jpg"/>
-                </div>
-                <div class="projects-info">
-                    <p class="projects-gATEGory">my work sun </p>
-                    <strong class="projects-title">
-                        <Span>devbooks</Span>
-                        <a href="https://andahmed.github.io/sun/" class="more-details">moredetails</a>
-
-                    </strong>
-
-
-
-                </div>
-            </div>
-            <div class="projects-card">
-                <div class="projects-image">
-                    <img src="p-8.jpg"/>
-                </div>
-                <div class="projects-info">
-                    <p class="projects-gATEGory">my work calc free</p>
-                    <strong class="projects-title">
-                        <Span>devbooks</Span>
-                        <a href="https://andahmed.github.io/calc/" class="more-details">moredetails</a>
-
-                    </strong>
-
-
-
-                </div>
-            </div>
-            <div class="projects-card">
-                <div class="projects-image">
-                    <img src="p-9.jpg"/>
-                </div>
-                <div class="projects-info">
-                    <p class="projects-gATEGory">my work SHOP</p>
-                    <strong class="projects-title">
-                        <Span>devbooks</Span>
-                        <a href="https://andahmed.github.io/SHOP1/" class="more-details">moredetails</a>
-
-                    </strong>
-
-
-
-                </div>
-            </div>
+        <div class="skill">
+          <h3>Systems and retail</h3>
+          <p>POS and cashier systems, receipt printers, peripherals, backups and data restore</p>
         </div>
-
+        <div class="skill">
+          <h3>Databases</h3>
+          <p>SQL Server (queries, backups, restore), SQLite, Excel</p>
+        </div>
+        <div class="skill">
+          <h3>Development</h3>
+          <p>Python, HTML, CSS, JavaScript, Git and GitHub</p>
+        </div>
+        <div class="skill">
+          <h3>Networks</h3>
+          <p>LAN and internet connectivity, shared and network printers, device setup</p>
+        </div>
+      </div>
     </section>
-    <section class="cards contact" id="contact">
-        <h2 class="title">let.s work together</h2>
-        <Div class="content">
-            <Div class="card">
-                <div class="icon">
-                    <i class="fab fa-linkedin"></i>
-                </div>
-                <div class="info">
-                    <h3>phone</h3>
-                    <p>whatsapp <br>01099050462 - or - 01122263363</p>
-                </div>
-                </Div>
-                <Div class="card">
-                    <div class="icon">
-                        <i class="fab fa-linkedin"></i>
-                    </div>
-                    <div class="info">
-                        <h3>email</h3>
-                        <p>  ahmedrafeet93@gmail.com</p>
-                    </div>
-                    </Div>
-                    <Div class="card">
-                      <div class="icon">
-                          <i class="fab fa-linkedin"></i>
-                      </div>
-                      <div class="info">
-                          <h3>facebook</h3>
-                          <button href="https://www.facebook.com/profile.php?id=100007631326944"></button>
-                      </div>
-                      </Div>
-                      <Div class="card">
-                        <div class="icon">
-                            <i class="fab fa-linkedin"></i>
-                        </div>
-                        <div class="info">
-                            <h3>GitHub</h3>
-                            <button href="https://github.com/Andahmed?tab=overview&from=2023-07-01&to=2023-07-31"></button>
-                        </div>
-                        </Div>
-                    </div>
-                    
 
-            
-        
+    <section class="card">
+      <h2>Project</h2>
+      <div class="entry">
+        <h3>Istakoza — Cashier and Back-Office System</h3>
+      </div>
+      <ul class="tags">
+        <li>Python</li><li>SQLite</li><li>SQL Server</li><li>Arabic RTL</li><li>Receipt printing</li>
+      </ul>
+      <ul>
+        <li>Built a two-part system for a restaurant business: a cashier app and a manager back-office app.</li>
+        <li>Arabic right-to-left interface with an English translation, designed for staff who work in Arabic.</li>
+        <li>Handles orders, order types, shifts and day close, staff permissions and reports.</li>
+        <li>Runs on SQLite and on SQL Server, with direct printing to an 80 mm thermal receipt printer.</li>
+        <li>Packaged as Windows builds for installation on branch PCs.</li>
+      </ul>
     </section>
-    <footer class="footer">
-        <p class="footer-title">wep diseyn <span>ahmed rafat</span></p>
-        <div class="social-icons">
-            <a href="#"><i class="fab fa-linkedin"></i></a>
-            <a href="#"><i class="fab fa-linkedin"></i></a>
-            <a href="#"><i class="fab fa-linkedin"></i></a>
-            <a href="#"><i class="fab fa-linkedin"></i></a>
+
+    <section class="card">
+      <h2>Experience</h2>
+      <div class="entry">
+        <h3>IT Support Specialist</h3>
+        <span class="dates">August 2024 – Present</span>
+      </div>
+      <p class="sub">Enterprise group — more than 20 branches, a call center and a factory</p>
+      <ul>
+        <li>Support users across more than 20 branches, a call center and a factory, covering software, hardware and database problems.</li>
+        <li>Install, configure and troubleshoot Windows desktops, laptops, printers and other peripherals.</li>
+        <li>Install, update and support business applications, including cashier and POS software used at branch level.</li>
+        <li>Maintain SQL Server databases: run queries, take backups and restore data when needed.</li>
+        <li>Set up and troubleshoot network and internet connectivity, shared printers and branch devices.</li>
+        <li>Log support requests, document fixes and follow up until issues are closed.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Education and languages</h2>
+      <div class="edu">
+        <h3 style="margin:0;font-size:17px">Cairo Higher Institute — Information Systems</h3>
+        <span class="dates">2016 – 2020</span>
+      </div>
+      <p class="sub" lang="ar" dir="rtl">معهد القاهرة العالي</p>
+      <p style="margin:0">Arabic — native. English — professional.</p>
+    </section>
+
+  </div>
+
+  <div id="page-ar" lang="ar" dir="rtl" hidden>
+
+    <header class="card hero">
+      <img class="photo" src="ahmed-profile.jpg" width="104" height="104" alt="أحمد رأفت محمد">
+      <div>
+        <h1>أحمد رأفت محمد</h1>
+        <p class="name-ar" dir="ltr">AHMED RAAFAT MOHAMED</p>
+        <p class="role">أخصائي دعم فني — سوفت وير وهارد وير وقواعد بيانات</p>
+        <p class="loc">القاهرة، حلوان، مصر</p>
+      </div>
+    </header>
+
+    <div class="links">
+      <a href="tel:+201099050462">01099050462</a>
+      <a href="mailto:ahmedrafeet93@gmail.com">ahmedrafeet93@gmail.com</a>
+      <a href="https://www.linkedin.com/in/ahmed-rafeet-1301821b9/" target="_blank" rel="noopener">لينكد إن</a>
+      <a href="https://github.com/Andahmed" target="_blank" rel="noopener">جيت هاب</a>
+    </div>
+
+    <section class="card">
+      <h2>نبذة</h2>
+      <p>أخصائي دعم فني بخبرة عملية تزيد عن سنتين في السوفت وير والهارد وير وقواعد البيانات، داخل مجموعة بها أكثر من 20 فرعًا وكول سنتر ومصنع.</p>
+      <p>يشمل العمل أجهزة ويندوز وأنظمة الكاشير ونقاط البيع وطابعات الفواتير والشبكات وقواعد بيانات <span class="ltr">SQL Server</span>. وكتابة الأدوات البرمجية لما يحتاجها العمل.</p>
+    </section>
+
+    <section class="card">
+      <h2>المهارات</h2>
+      <div class="grid">
+        <div class="skill">
+          <h3>الدعم الفني</h3>
+          <p>أجهزة ويندوز، صيانة وإصلاح الهارد وير، تثبيت وتحديث البرامج، دعم المستخدمين، تسجيل الطلبات والتوثيق</p>
         </div>
-    </footer>
-    
-    
+        <div class="skill">
+          <h3>الأنظمة والتجزئة</h3>
+          <p>أنظمة الكاشير ونقاط البيع، طابعات الفواتير، الملحقات، النسخ الاحتياطي واستعادة البيانات</p>
+        </div>
+        <div class="skill">
+          <h3>قواعد البيانات</h3>
+          <p><span class="ltr">SQL Server</span> (استعلامات، نسخ احتياطي، استرجاع)، <span class="ltr">SQLite</span>، <span class="ltr">Excel</span></p>
+        </div>
+        <div class="skill">
+          <h3>التطوير</h3>
+          <p><span class="ltr">Python</span>، <span class="ltr">HTML</span>، <span class="ltr">CSS</span>، <span class="ltr">JavaScript</span>، <span class="ltr">Git</span> و<span class="ltr">GitHub</span></p>
+        </div>
+        <div class="skill">
+          <h3>الشبكات</h3>
+          <p>شبكات <span class="ltr">LAN</span> والإنترنت، الطابعات المشتركة، تجهيز الأجهزة</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>مشروع</h2>
+      <div class="entry">
+        <h3>استاكوزا — نظام كاشير وإدارة خلفية</h3>
+      </div>
+      <ul class="tags">
+        <li>Python</li><li>SQLite</li><li>SQL Server</li><li>واجهة عربية</li><li>طباعة الفواتير</li>
+      </ul>
+      <ul>
+        <li>نظام من جزأين لمطعم: تطبيق كاشير وتطبيق إدارة للمدير.</li>
+        <li>واجهة عربية من اليمين إلى اليسار مع ترجمة إنجليزية، مصممة لموظفين يعملون بالعربية.</li>
+        <li>يتعامل مع الطلبات وأنواع الطلبات والورديات وتقفيل اليوم وصلاحيات الموظفين والتقارير.</li>
+        <li>يعمل على <span class="ltr">SQLite</span> وعلى <span class="ltr">SQL Server</span>، مع طباعة مباشرة على طابعة فواتير حرارية <span class="ltr">80</span> مم.</li>
+        <li>نسخ ويندوز جاهزة للتثبيت على أجهزة الفروع.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>الخبرة</h2>
+      <div class="entry">
+        <h3>أخصائي دعم فني</h3>
+        <span class="dates">أغسطس 2024 – حتى الآن</span>
+      </div>
+      <p class="sub">مجموعة مؤسسية — أكثر من 20 فرعًا وكول سنتر ومصنع</p>
+      <ul>
+        <li>دعم المستخدمين في أكثر من 20 فرعًا وكول سنتر ومصنع، في مشاكل السوفت وير والهارد وير وقواعد البيانات.</li>
+        <li>تركيب وضبط وصيانة أجهزة ويندوز واللابتوبات والطابعات والملحقات.</li>
+        <li>تركيب وتحديث ودعم تطبيقات العمل، ومنها برامج الكاشير ونقاط البيع في الفروع.</li>
+        <li>صيانة قواعد بيانات <span class="ltr">SQL Server</span>: تنفيذ الاستعلامات وأخذ النسخ الاحتياطية واستعادة البيانات عند الحاجة.</li>
+        <li>إعداد واستكشاف مشاكل الشبكة والإنترنت والطابعات المشتركة وأجهزة الفروع.</li>
+        <li>تسجيل طلبات الدعم وتوثيق الحلول والمتابعة حتى إغلاق المشكلة.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>التعليم واللغات</h2>
+      <div class="edu">
+        <h3 style="margin:0;font-size:17px">معهد القاهرة العالي — نظم المعلومات</h3>
+        <span class="dates">2016 – 2020</span>
+      </div>
+      <p class="sub" dir="ltr">Cairo Higher Institute</p>
+      <p style="margin:0">العربية — اللغة الأم. الإنجليزية — احترافية.</p>
+    </section>
+
+  </div>
+
+  <footer>Ahmed Raafat Mohamed · Cairo, Egypt</footer>
+</div>
+
+<script>
+(function(){
+  var btnEn = document.getElementById('btn-en');
+  var btnAr = document.getElementById('btn-ar');
+  var pageEn = document.getElementById('page-en');
+  var pageAr = document.getElementById('page-ar');
+  function setLang(lang){
+    var ar = lang === 'ar';
+    document.documentElement.lang = ar ? 'ar' : 'en';
+    document.documentElement.dir = ar ? 'rtl' : 'ltr';
+    pageEn.hidden = ar;
+    pageAr.hidden = !ar;
+    btnEn.setAttribute('aria-pressed', ar ? 'false' : 'true');
+    btnAr.setAttribute('aria-pressed', ar ? 'true' : 'false');
+    document.title = ar ? 'أحمد رأفت محمد — أخصائي دعم فني' : 'Ahmed Raafat Mohamed — IT Support Specialist';
+    try { localStorage.setItem('lang', ar ? 'ar' : 'en'); } catch(e) {}
+  }
+  btnEn.addEventListener('click', function(){ setLang('en'); });
+  btnAr.addEventListener('click', function(){ setLang('ar'); });
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch(e) {}
+  var param = null;
+  try { param = new URLSearchParams(location.search).get('lang'); } catch(e) {}
+  setLang((param || saved) === 'ar' ? 'ar' : 'en');
+})();
+</script>
 </body>
 </html>
